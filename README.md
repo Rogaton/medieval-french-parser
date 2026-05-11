@@ -339,10 +339,10 @@ If you use this parser, please cite:
 
 ```bibtex
 @software{medieval_french_parser,
-  author = {YOUR NAME},
+  author = {Linden, André},
   title = {Neural-Symbolic Dependency Parser for Medieval French},
   year = {2025},
-  url = {YOUR-GITHUB-URL},
+  url = {https://github.com/Rogaton/medieval-french-parser},
   note = {Hybrid parser combining DiaParser with Prolog validation}
 }
 ```
