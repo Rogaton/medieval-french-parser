@@ -1,0 +1,3 @@
+[submodule "data/UD_Old_French-SRCMF"]
+	path = data/UD_Old_French-SRCMF
+	url = https://github.com/UniversalDependencies/UD_Old_French-SRCMF.git
